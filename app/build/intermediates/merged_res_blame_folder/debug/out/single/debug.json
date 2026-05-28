@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-merged_res-28:\\drawable_flip_card_bg.xml.flat",
+        "source": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-main-30:\\drawable\\flip_card_bg.xml"
+    },
+    {
+        "merged": "com.nothing.widget.app-merged_res-28:/xml_battery_widget_info.xml.flat",
+        "source": "com.nothing.widget.app-main-30:/xml/battery_widget_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-merged_res-28:\\font_playfairdisplayvariablefont_wght.ttf.flat",
+        "source": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-main-30:\\font\\playfairdisplayvariablefont_wght.ttf"
+    },
+    {
+        "merged": "com.nothing.widget.app-merged_res-28:/xml_nothing_widget_info.xml.flat",
+        "source": "com.nothing.widget.app-main-30:/xml/nothing_widget_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-merged_res-28:\\font_ndot.ttf.flat",
+        "source": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-main-30:\\font\\ndot.ttf"
+    },
+    {
+        "merged": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-merged_res-28:\\layout_nothing_widget_2x1.xml.flat",
+        "source": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-main-30:\\layout\\nothing_widget_2x1.xml"
+    },
+    {
+        "merged": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-merged_res-28:\\xml_battery_widget_info.xml.flat",
+        "source": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-main-30:\\xml\\battery_widget_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-merged_res-28:\\layout_nothing_widget_1x1.xml.flat",
+        "source": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-main-30:\\layout\\nothing_widget_1x1.xml"
+    },
+    {
+        "merged": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-merged_res-28:\\layout_battery_widget.xml.flat",
+        "source": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-main-30:\\layout\\battery_widget.xml"
+    },
+    {
+        "merged": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-merged_res-28:\\xml_nothing_widget_info.xml.flat",
+        "source": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-main-30:\\xml\\nothing_widget_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-merged_res-28:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-main-30:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-merged_res-28:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-main-30:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-merged_res-28:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\jarne\\.gradle\\daemon\\8.5\\com.nothing.widget.app-main-30:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    }
+]

@@ -1,0 +1,29 @@
+R_DEF: Internal format may change without notice
+local
+color nothing_black
+color nothing_grey_card
+color nothing_grey_inactive
+color nothing_red
+color nothing_white
+drawable flip_card_bg
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+font ndot
+font playfairdisplayvariablefont_wght
+id image_battery_dots
+id image_dot_matrix
+id text_date
+id text_date_2x1
+id text_hours
+id text_minutes
+id text_time_2x1
+layout battery_widget
+layout nothing_widget_1x1
+layout nothing_widget_2x1
+mipmap ic_launcher
+string app_name
+string widget_name_battery
+string widget_name_clock
+style Theme.NothingWidget
+xml battery_widget_info
+xml nothing_widget_info

@@ -1,0 +1,129 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.nothing.widget"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="33" />
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] C:\Users\jarne\.gradle\caches\transforms-3\75ffad47f534f9ef3f0a946ebe8f3ba6\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.nothing.widget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] C:\Users\jarne\.gradle\caches\transforms-3\75ffad47f534f9ef3f0a946ebe8f3ba6\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] C:\Users\jarne\.gradle\caches\transforms-3\75ffad47f534f9ef3f0a946ebe8f3ba6\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.nothing.widget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] C:\Users\jarne\.gradle\caches\transforms-3\75ffad47f534f9ef3f0a946ebe8f3ba6\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] C:\Users\jarne\.gradle\caches\transforms-3\75ffad47f534f9ef3f0a946ebe8f3ba6\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:4:5-42:19
+18        android:allowBackup="true"
+18-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.9.0] C:\Users\jarne\.gradle\caches\transforms-3\75ffad47f534f9ef3f0a946ebe8f3ba6\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:icon="@mipmap/ic_launcher"
+22-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:6:9-43
+23        android:label="@string/app_name"
+23-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:7:9-41
+24        android:testOnly="true"
+25        android:theme="@style/Theme.NothingWidget" >
+25-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:8:9-51
+26        <activity
+26-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:10:9-17:20
+27            android:name="com.nothing.widget.MainActivity"
+27-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:11:13-41
+28            android:exported="true" >
+28-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:12:13-36
+29            <intent-filter>
+29-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:13:13-16:29
+30                <action android:name="android.intent.action.MAIN" />
+30-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:14:17-69
+30-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:14:25-66
+31
+32                <category android:name="android.intent.category.LAUNCHER" />
+32-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:15:17-77
+32-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:15:27-74
+33            </intent-filter>
+34        </activity>
+35
+36        <!-- Broadcast Receiver for your Nothing OS Widget -->
+37        <receiver
+37-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:20:9-28:20
+38            android:name="com.nothing.widget.NothingWidgetProvider"
+38-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:20:19-56
+39            android:exported="true"
+39-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:22:13-36
+40            android:label="@string/widget_name_clock" >
+40-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:21:13-54
+41            <intent-filter>
+41-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:23:13-25:29
+42                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+42-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:24:17-84
+42-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:24:25-81
+43            </intent-filter>
+44
+45            <meta-data
+45-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:26:13-27:63
+46                android:name="android.appwidget.provider"
+46-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:26:24-65
+47                android:resource="@xml/nothing_widget_info" />
+47-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:27:17-60
+48        </receiver>
+49
+50        <!-- Battery Widget -->
+51        <receiver
+51-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:31:9-40:20
+52            android:name="com.nothing.widget.BatteryWidgetProvider"
+52-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:31:19-56
+53            android:exported="true"
+53-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:33:13-36
+54            android:label="@string/widget_name_battery" >
+54-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:32:13-56
+55            <intent-filter>
+55-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:34:13-37:29
+56                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+56-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:24:17-84
+56-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:24:25-81
+57                <action android:name="com.nothing.widget.UPDATE_BATTERY" />
+57-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:36:17-76
+57-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:36:25-73
+58            </intent-filter>
+59
+60            <meta-data
+60-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:26:13-27:63
+61                android:name="android.appwidget.provider"
+61-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:26:24-65
+62                android:resource="@xml/battery_widget_info" />
+62-->C:\Users\jarne\Projects\NothingOS_Widget_Files\app\src\main\AndroidManifest.xml:27:17-60
+63        </receiver>
+64
+65        <provider
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jarne\.gradle\caches\transforms-3\b3736cb0182e3bae2e59c9c3131b313e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+66            android:name="androidx.startup.InitializationProvider"
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jarne\.gradle\caches\transforms-3\b3736cb0182e3bae2e59c9c3131b313e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+67            android:authorities="com.nothing.widget.androidx-startup"
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jarne\.gradle\caches\transforms-3\b3736cb0182e3bae2e59c9c3131b313e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+68            android:exported="false" >
+68-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jarne\.gradle\caches\transforms-3\b3736cb0182e3bae2e59c9c3131b313e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+69            <meta-data
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jarne\.gradle\caches\transforms-3\b3736cb0182e3bae2e59c9c3131b313e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jarne\.gradle\caches\transforms-3\b3736cb0182e3bae2e59c9c3131b313e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+71                android:value="androidx.startup" />
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jarne\.gradle\caches\transforms-3\b3736cb0182e3bae2e59c9c3131b313e\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+72            <meta-data
+72-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\jarne\.gradle\caches\transforms-3\e0a8473aa0c3f10ca5284d46c61f991e\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+73                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+73-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\jarne\.gradle\caches\transforms-3\e0a8473aa0c3f10ca5284d46c61f991e\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+74                android:value="androidx.startup" />
+74-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\jarne\.gradle\caches\transforms-3\e0a8473aa0c3f10ca5284d46c61f991e\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+75        </provider>
+76    </application>
+77
+78</manifest>

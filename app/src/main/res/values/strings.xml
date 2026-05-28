@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Nothing Widget</string>
+    <string name="widget_name_clock">Nothing Clock (2x1)</string>
+    <string name="widget_name_battery">Nothing Battery (2x1)</string>
+</resources>

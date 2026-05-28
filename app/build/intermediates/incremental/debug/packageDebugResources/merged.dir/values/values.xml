@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nothing_black">#000000</color>
+    <color name="nothing_grey_card">#111111</color>
+    <color name="nothing_grey_inactive">#262626</color>
+    <color name="nothing_red">#FF0800</color>
+    <color name="nothing_white">#FFFFFF</color>
+    <string name="app_name">Nothing Widget</string>
+    <string name="widget_name_battery">Nothing Battery (2x1)</string>
+    <string name="widget_name_clock">Nothing Clock (2x1)</string>
+    <style name="Theme.NothingWidget" parent="Theme.AppCompat.NoActionBar">
+        
+    </style>
+</resources>
